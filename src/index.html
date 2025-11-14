@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Futurrizon Technologies</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+    integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom font setup for a professional look */
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+    :root {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .font-serif {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Custom styles for the file input to look cleaner */
+    .custom-file-input::-webkit-file-upload-button {
+      visibility: hidden;
+    }
+
+    .custom-file-input::before {
+      content: 'UPLOAD FILES';
+      display: inline-block;
+      background: white;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      padding: 6px 12px;
+      outline: none;
+      white-space: nowrap;
+      -webkit-user-select: none;
+      cursor: pointer;
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.875rem;
+      /* text-sm */
+      transition: background-color 0.2s;
+    }
+
+    .custom-file-input:hover::before {
+      background-color: #f7f7f7;
+    }
+
+    .custom-file-input:active::before {
+      background-color: #e0e0e0;
+    }
+
+    .map-iframe {
+      border: 0;
+      width: 100%;
+      height: 450px;
+    }
+  </style>
+</head>
+
+<body class="text-gray-900 bg-white">
+  <div class="min-h-screen">
+
+    <header id="header" class="w-full flex justify-center items-center py-8 px-4">
+      <img
+        src="https://img1.wsimg.com/isteam/ip/0338d388-16fb-4310-872f-1733acef6ee8/Original%20Logo.png/:/rs=w:909,h:400,cg:true,m/cr=w:909,h:400/qt=q:95"
+        alt="Futurrizon Technologies Logo"
+        class="h-auto max-w-xs md:max-w-md max-h-24 md:max-h-40 rounded-lg shadow-md" />
+    </header>
+
+    <div id="about"
+      class="flex flex-col md:flex-row justify-center items-stretch px-4 sm:px-10 md:px-20 mb-20 md:mb-28 gap-4 rounded-lg overflow-hidden">
+
+      <img
+        src="https://img1.wsimg.com/isteam/stock/lVNa0wm/:/cr=t:13.69%25,l:0%25,w:100%25,h:72.61%25/rs=w:974,h:500,cg:true"
+        alt="Modern office interior" class="w-full md:w-[65%] object-cover rounded-lg shadow-xl" />
+
+      <div
+        class="flex flex-col justify-center items-center bg-blue-50 p-7 md:p-10 w-full md:w-[35%] text-center rounded-lg shadow-xl">
+        <p class="mb-3 text-sm font-semibold text-blue-700">WELCOME</p>
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-serif mb-3 leading-tight">Revolutionize Your Workflow</h1>
+        <p class="text-gray-500 text-base">
+          Discover innovative software solutions for your business needs.
+        </p>
+      </div>
+    </div>
+
+
+    <div id="why-choose-us" class="px-4 sm:px-10 md:px-20 mb-20 md:mb-28">
+      <h4 class="text-xl uppercase text-blue-950 font-semibold tracking-wider mb-10 border-b-2 border-blue-500 pb-2">
+        Why Choose FUTURRIZON TECHNOLOGIES PVT LTD
+      </h4>
+
+
+      <div
+        class="flex flex-col md:flex-row items-center justify-center mb-16 rounded-xl overflow-hidden shadow-lg bg-white">
+        <div class="w-full md:w-[50%]">
+          <img src="https://img1.wsimg.com/isteam/stock/ukalOdpP0DfPxypk2/:/rs=w:1200,h:600,cg:true,m/cr=w:1200,h:600"
+            alt="Team collaboration" class="w-full h-auto object-cover" />
+        </div>
+        <div class="w-full md:w-[50%] text-center flex flex-col justify-center items-center p-8 md:p-12">
+          <h2 class="text-3xl font-serif mb-3 text-blue-800">Expertise</h2>
+          <p class="text-gray-600">
+            Our team consists of experienced software developers and designers who have worked on a variety of projects.
+            We have expertise in a range of technologies and tools, including cloud computing, machine learning, and
+            blockchain technology.
+          </p>
+        </div>
+      </div>
+
+
+      <div
+        class="flex flex-col md:flex-row-reverse items-center justify-center mb-16 rounded-xl overflow-hidden shadow-lg bg-blue-50">
+        <div class="w-full md:w-[50%]">
+          <img src="https://img1.wsimg.com/isteam/stock/uOkgbPQw3rhK40O8W/:/rs=w:1200,h:600,cg:true,m/cr=w:1200,h:600"
+            alt="Quality assurance checklist" class="w-full h-auto object-cover" />
+        </div>
+        <div class="w-full md:w-[50%] text-center flex flex-col justify-center items-center p-8 md:p-12">
+          <h2 class="text-3xl font-serif mb-3 text-blue-800">Quality</h2>
+          <p class="text-gray-600">
+            We are committed to delivering high-quality software solutions to our clients. Our team follows best
+            practices in software development and testing to ensure that our clients receive a reliable and bug-free
+            product.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="flex flex-col md:flex-row items-center justify-center rounded-xl overflow-hidden shadow-lg bg-white">
+        <div class="w-full md:w-[50%]">
+          <img src="https://img1.wsimg.com/isteam/stock/6qE2Pn1/:/rs=w:1200,h:600,cg:true,m/cr=w:1200,h:600"
+            alt="Digital communication" class="w-full h-auto object-cover" />
+        </div>
+        <div class="w-full md:w-[50%] text-center flex flex-col justify-center items-center p-8 md:p-12">
+          <h2 class="text-3xl font-serif mb-3 text-blue-800">Communication</h2>
+          <p class="text-gray-600">
+            We believe that communication is key to a successful project. We work closely with our clients to understand
+            their needs and keep them informed throughout the development process.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div id="our-company" class="px-4 sm:px-10 md:px-20 mb-20 md:mb-28">
+      <h4 class="text-xl uppercase text-blue-950 font-semibold tracking-wider mb-10 border-b-2 border-blue-500 pb-2">Our
+        Company</h4>
+      <div class="flex flex-col lg:flex-row justify-between items-start gap-8">
+
+
+        <div class="flex flex-col justify-content items-stretch w-full lg:w-[32%] rounded-xl overflow-hidden shadow-xl">
+          <img src="https://img1.wsimg.com/isteam/stock/WVVjzOg/:/rs=w:365,h:365,cg:true,m/cr=w:365,h:365/qt=q:69"
+            alt="Story illustration" class="w-full h-60 object-cover" />
+          <div class="bg-blue-50 text-center p-8">
+            <h3 class="text-2xl font-serif mb-3 text-blue-800">Our Story</h3>
+            <p class="mb-3 text-gray-600">
+              We started FUTURRIZON TECHNOLOGIES PVT LTD in 2022 with the goal of creating innovative software solutions
+              that make people's lives easier.
+            </p>
+          </div>
+        </div>
+
+
+        <div class="flex flex-col justify-content items-stretch w-full lg:w-[32%] rounded-xl overflow-hidden shadow-xl">
+          <img src="https://img1.wsimg.com/isteam/stock/wNpZpjq/:/rs=w:365,h:365,cg:true,m/cr=w:365,h:365/qt=q:69"
+            alt="Technology illustration" class="w-full h-60 object-cover" />
+          <div class="bg-blue-50 text-center p-8">
+            <h3 class="text-2xl font-serif mb-3 text-blue-800">Our Technology</h3>
+            <p class="mb-3 text-gray-600">
+              We use the latest technology and tools to develop software solutions that are fast, reliable, and
+              scalable.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-col justify-content items-stretch w-full lg:w-[32%] rounded-xl overflow-hidden shadow-xl">
+          <img src="https://img1.wsimg.com/isteam/stock/V8amlDK/:/rs=w:365,h:365,cg:true,m/cr=w:365,h:365/qt=q:69"
+            alt="Approach illustration" class="w-full h-60 object-cover" />
+          <div class="bg-blue-50 text-center p-8">
+            <h3 class="text-2xl font-serif mb-3 text-blue-800">Our Approach</h3>
+            <p class="mb-3 text-gray-600">
+              We work closely with our clients to understand their unique needs and develop customized solutions that
+              meet those needs. Our agile development process ensures that our clients are involved every step of the
+              way.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div id="contact" class="px-4 sm:px-10 md:px-20 mb-20 md:mb-28">
+      <h4 class="text-xl uppercase text-blue-950 font-semibold tracking-wider mb-10 border-b-2 border-blue-500 pb-2">
+        Contact Us</h4>
+      <div class="flex flex-col md:flex-row justify-between items-start gap-10">
+
+        <div id="form" class="w-full md:w-[50%] p-6 md:p-8 rounded-xl border border-gray-100 shadow-lg">
+          <h3 class="text-3xl font-serif mb-6 text-blue-800">Get in Touch</h3>
+          <form action="" class="w-full">
+            <input type="text" name="name" id="name"
+              class="outline-0 border-b border-gray-300 focus:border-blue-500 w-full py-3 mb-8 transition duration-200"
+              placeholder="Name" />
+            <input type="email" name="email" id="email"
+              class="outline-0 border-b border-gray-300 focus:border-blue-500 w-full py-3 mb-8 transition duration-200"
+              placeholder="Email*" required />
+            <textarea name="about" id="project"
+              class="outline-0 border border-gray-300 focus:border-blue-500 w-full p-4 mb-8 rounded-lg transition duration-200"
+              rows="5" placeholder="Tell us about your project"></textarea>
+
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 gap-4">
+              <input type="file" name="file" id="file" class="outline-none py-2 w-full custom-file-input"
+                title="Upload project files" required />
+              <p class="text-sm text-gray-600 self-start sm:self-center">
+                Attachments (0)
+              </p>
+            </div>
+
+            <button type="submit"
+              class="bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white font-bold tracking-wider w-full py-4 uppercase rounded-lg shadow-md transition duration-200">
+              SEND
+            </button>
+            <p class="text-xs text-center text-gray-500 mt-4">
+              This site is protected by reCAPTCHA and the Google
+              <a href="#" class="text-blue-600 hover:underline">Privacy Policy</a> and
+              <a href="#" class="text-blue-600 hover:underline">Terms of Service</a> apply.
+            </p>
+          </form>
+        </div>
+
+
+        <div id="address" class="w-full md:w-[50%] p-6 md:p-8 bg-gray-50 text-gray-700 rounded-xl shadow-lg">
+          <h3 class="text-xl font-semibold mb-4 text-blue-800">Questions or Comments?</h3>
+          <p class="mb-6">
+            We know that our clients have unique needs. Send us a message, and we will get back to you soon.
+          </p>
+
+          <p class="font-bold text-lg mb-2">FUTURRIZON TECHNOLOGIES PVT LTD</p>
+          <p class="mb-4">
+            B-1213/1214, SivantaOne Business Park, Opp. Nalli Silk Sarees, Pritam Nagar Road, Ashram Road, Ahmedabad -
+            380007
+          </p>
+          <p class="mb-1">
+            <span class="font-semibold">General:</span> info@futurrizon.com
+          </p>
+          <p class="mb-4">
+            <span class="font-semibold">Careers:</span> hr@futurrizon.com
+          </p>
+          <p class="font-semibold text-green-700">
+            Hours: Open today 09:00 am – 06:00 pm
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.9112504624436!2d72.5043229753431!3d23.027030616161767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8f7e82ce2cbb%3A0x751e17818d8edecc!2sAppUnik!5e0!3m2!1sen!2sin!4v1763111728382!5m2!1sen!2sin"
+    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <div width="100%" height="450px">
+    <span class="flex justify-center item-center PY-8 PX-8 mt-8">Copyright © 2025 <a href=""
+        class="font-semibold">FUTURRIZON TECHNOLOGIES </a> PVT LTD - All Rights Reserved</span>
+    <i class="fa-brands fa-linkedin" alt="img"></i>
+    <span class="flex justify-center items-center py-8"><a href="#" target="_top">HOME</a></span>
+
+  </div>
+</body>
+
+</html>
